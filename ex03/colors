@@ -1,0 +1,6 @@
+#!/bin/bash
+colours=("red" "green" "dark blue")
+
+for colour in "${colours[@]}"; do
+echo "Colour: $colour"
+done
